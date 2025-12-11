@@ -1,0 +1,57 @@
+.fgfg img{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.tamak{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+
+}
+
+.tamak3  img{
+
+margin-top: -350px;
+ 
+   
+    top: 900007px;
+    left: 541px;
+    right: 1000px;
+    margin-left: 1000px;
+ 
+}
+
+.SOZSOZ{
+    width: 536px;
+    height: 288px;
+    top: 192px;
+    left: 92px;
+}
+
+.qween{
+    display: flex;
+    width: 872px;
+    height: 104px;
+    top: 756px;
+}
+
+.box{
+    width: 2509px;
+    height: 297px;
+    background-color: #F2F4FA;
+    color: #F2F4FA;
+}
+
+.boxs{
+    width: 1440px;
+    height: 3966px;
+}
+
+.button:hover{
+    background-color: #FFE145;
+    color: #FFE145;
+    
+
+}
